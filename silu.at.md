@@ -15,6 +15,6 @@ silu.at 사이트 사양 문서
 
 
 ### color scheme 값의 종류와 의미
-- system: 기본값, 사용자의 시스템 light, dark 설정을 따른다.
-- light: Light mode color scheme을 사용한다.
-- dark: Dark mode color scheme을 사용한다.
+- `system`: 기본값, 사용자의 시스템 light, dark 설정을 따른다.
+- `light`: Light mode color scheme을 사용한다.
+- `dark`: Dark mode color scheme을 사용한다.
